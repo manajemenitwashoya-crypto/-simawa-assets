@@ -3,6 +3,6 @@
   "target": {
     "namespace": "android_app",
     "package_name": "app.netlify.maalwashoya.twa",
-    "sha256_cert_fingerprints": ["7B:85:B2:7D:52:BF:CA:CA:B1:26:BC:D5:BF:AF:41:01:88:A7:FE:BF:EC:7B:19:89:C4:96:79:44:A1:26:9D:E9"]
+    "sha256_cert_fingerprints": ["5D:68:3C:56:B6:75:FC:CC:77:93:E6:B0:5A:B3:EA:CD:52:9C:3E:1F:07:B2:90:3C:3A:C6:0B:B9:B6:3B:6C:18"]
   }
 }]
