@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "app.netlify.maalwashoya.twa",
+    "sha256_cert_fingerprints": ["7B:85:B2:7D:52:BF:CA:CA:B1:26:BC:D5:BF:AF:41:01:88:A7:FE:BF:EC:7B:19:89:C4:96:79:44:A1:26:9D:E9"]
+  }
+}]
